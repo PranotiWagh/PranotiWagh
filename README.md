@@ -1,19 +1,22 @@
-## Hi Hey there, I'm Pranoti ! 👋
+### Hi, I'm Pranoti Wagh 👋
 
-Software Engineer | Passionate about building tools that solve real problems.
+**Full Stack & AI Engineer** — I build web applications and AI chatbots, test them thoroughly, and ship them reliably with GitHub Actions CI/CD.
 
-<!--
-**PranotiWagh/PranotiWagh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Building:** Web applications & backend APIs using **Python, FastAPI, Java, JavaScript, and SQL**
+- **AI Work:** Website chatbots & automation powered by **pre-trained models and LLMs**
+- **Quality:** Functional, regression, smoke, sanity, integration & UI testing + SQL data validation
+- **Deploying:** Automated build & server deployment workflows with **GitHub Actions CI/CD**
+- **Currently:** Pursuing my **M.E. in Computer Engineering** and exploring **Agentic AI Development**
 
-Here are some ideas to get you started:
+---
 
-💡 Languages:   Java | Python | C | C++ 
-🧰 Web Technologies:  HTML | CSS | JavaScript |  React JS
-🛢️ Databases:  MariaDB | MySQL | MSSQL  |  Oracle
-🍃 Backend Development:** Spring Boot | Hibernate
-🤖 Machine Learning:** NumPy | Pandas | Scikit-Learn | TensorFlow 
-⚙️ Operating System: Windows  |  Linux
-⚙️Tools: Git, GitHub, VS Code
+#### Tech Stack
+- **Frontend:** HTML · CSS ·JavaScript · React JS
+- **Backend:** Python · FastAPI · Java · Spring boot
+- **Database:** SQL · MySQL · MSSQL · Oracle SQL · SQLLite
+- **AI / ML:** LLMs · Generative AI · Agentic AI · Pre-Trained Models · Chatbots
+- **QA & Testing:** Manual Testing · Functional & Regression Testing · SDLC / STLC · Defect Lifecycle
+- **DevOps & Tools:** Git · GitHub Actions · CI/CD · Agile (Scrum)
 
+---
 
--->
